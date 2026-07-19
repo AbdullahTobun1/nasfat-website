@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facility Hire - NASFAT Dartford</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        .page-header {
+            background: linear-gradient(135deg, #1a237e 0%, #2E7D32 100%);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .back-to-home {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 10px 20px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .back-to-home:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        .page-header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .page-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* MAIN CONTENT */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .info-section {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .info-section h2 {
+            color: #1a237e;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #2E7D32;
+            padding-bottom: 10px;
+        }
+
+        .info-section h3 {
+            color: #2E7D32;
+            font-size: 1.3rem;
+            margin: 25px 0 15px;
+        }
+
+        .info-section p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .features-list {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .features-list li {
+            padding: 10px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .features-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #2E7D32;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* GOOGLE FORM CONTAINER */
+        .form-container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .form-container h2 {
+            color: #1a237e;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .form-container p {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .google-form-wrapper {
+            background: #f9f9f9;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 20px;
+            min-height: 800px;
+        }
+
+        .google-form-wrapper iframe {
+            width: 100%;
+            min-height: 800px;
+            border: none;
+        }
+
+        /* FOOTER */
+        .page-footer {
+            background: #1a237e;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+
+        .page-footer a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 1.8rem;
+            }
+            .info-section, .form-container {
+                padding: 25px;
+            }
+            .back-to-home {
+                position: relative;
+                top: 0;
+                left: 0;
+                display: inline-block;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="page-header">
+        <a href="index.html" class="back-to-home">
+            <i class="fas fa-arrow-left"></i> Back to Home
+        </a>
+        <h1><i class="fas fa-building"></i> Facility Hire</h1>
+        <p>Book Our Venue for Your Event</p>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+        
+        <!-- INFORMATION SECTION -->
+        <div class="info-section">
+            <h2>About Our Facility</h2>
+            <p>NASFAT Dartford Islamic Community Centre offers spacious, clean, and well-maintained facilities available for hire for various community and private events.</p>
+            
+            <h3>What We Offer:</h3>
+            <ul class="features-list">
+                <li>Main prayer hall (capacity: 200+ people)</li>
+                <li>Separate sisters' hall</li>
+                <li>Classrooms for educational programs</li>
+                <li>Kitchen facilities available</li>
+                <li>Ample parking space</li>
+                <li>Wheelchair accessible</li>
+                <li>Audio/visual equipment available</li>
+            </ul>
+
+            <h3>Suitable For:</h3>
+            <ul class="features-list">
+                <li>Wedding ceremonies (Nikkah)</li>
+                <li>Eid celebrations</li>
+                <li>Community gatherings</li>
+                <li>Educational seminars</li>
+                <li>Youth programs</li>
+                <li>Charity events</li>
+                <li>Funeral services</li>
+            </ul>
+
+            <h3>Pricing:</h3>
+            <p><strong>Community Events:</strong> £50-100 per hour<br>
+            <strong>Private Events:</strong> £100-150 per hour<br>
+            <strong>Full Day Hire:</strong> £500-800<br>
+            <em>(Special rates for NASFAT members - contact us for details)</em></p>
+
+            <p style="background: #e8f5e9; padding: 15px; border-left: 4px solid #2E7D32; margin-top: 20px;">
+                <strong>Note:</strong> All bookings are subject to availability and must comply with our facility usage guidelines. A deposit is required to secure your booking.
+            </p>
+        </div>
+
+        <!-- GOOGLE FORM SECTION -->
+        <div class="form-container">
+            <h2><i class="fas fa-calendar-check"></i> Request a Booking</h2>
+            <p>Fill out the form below to request facility hire. We'll get back to you within 2-3 working days.</p>
+            
+            <div class="google-form-wrapper">
+                               <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScofoAxNvMGNe2n_8jndgBztemJaV_VvdS518AxCG7sUaRVUQ/viewform?embedded=true" 
+        width="100%" 
+        height="2629" 
+        frameborder="0" 
+        marginheight="0" 
+        marginwidth="0">
+    Loading…
+</iframe> 
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="page-footer">
+        <p>&copy; 2026 NASFAT Dartford Pageswalk Branch. All rights reserved.</p>
+        <p>Questions? Contact us at <a href="mailto:info@nasfat.org.uk">info@nasfat.org.uk</a> or call +44 7886474973</p>
+    </footer>
+
+</body>
+</html>
