@@ -1,0 +1,1979 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASFAT UK & Ireland</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background: #f5f5f5;
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* LEFT SIDEBAR */
+        .sidebar {
+            width: 250px;
+            background: white;
+            padding: 20px;
+            position: fixed;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            overflow-y: auto;
+            box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+            z-index: 100;
+        }
+
+        .logo {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* NEW NASFAT TEXT LOGO STYLES */
+        /* CLEAN LOGO STYLES */
+.logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px 0;
+}
+
+.logo-main-text {
+    /* Cleaner, heavier font that looks like the sign but isn't blocky */
+    font-family: 'Impact', 'Arial Narrow', sans-serif; 
+    font-size: 3.5rem;
+    color: #000000;
+    letter-spacing: 1px;
+    line-height: 1;
+    margin-bottom: 8px;
+    position: relative;
+    display: inline-block;
+}
+
+/* PURE GREEN CRESCENT - NO BOXES */
+.islamic-symbol {
+    position: absolute;
+    top: -35px;
+    right: -40px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    /* This creates the crescent shape using shadows */
+    box-shadow: -6px 6px 0 0 #2E7D32; 
+    transform: rotate(20deg);
+    z-index: 2;
+}
+
+/* THE STAR NEXT TO CRESCENT */
+.islamic-star {
+    position: absolute;
+    top: -23px;
+    right: -28px;
+    color: #2E7D32;
+    font-size: 1.8rem;
+    transform: rotate(-15deg);
+    z-index: 2;
+    /* Removes any emoji background */
+    filter: drop-shadow(0 0 0 #2E7D32);
+    -webkit-text-fill-color: #2E7D32; 
+}
+
+.logo-subtext {
+    font-family: 'Arial', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: #2E7D32;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border-top: 2px solid #000;
+    border-bottom: 2px solid #000;
+    padding: 5px 0;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.logo-tagline {
+    font-family: 'Arial', sans-serif;
+    font-size: 0.7rem;
+    color: #000;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    letter-spacing: 0.5px;
+}
+
+.logo-mission {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #2E7D32;
+    font-weight: bold;
+}
+/* COMPACT STRUCTURE SECTION */
+.structure-section {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.structure-section h2 {
+    color: #1a237e;
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+}
+
+.hierarchy-flow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hierarchy-step {
+    background: #f8f9fa;
+    padding: 15px 20px;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 200px;
+    max-width: 280px;
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s;
+}
+
+/* Highlight the Branch level since this is a branch website */
+.hierarchy-step.active {
+    background: #e8f5e9;
+    border-color: #2E7D32;
+}
+
+.step-icon {
+    font-size: 1.5rem;
+    color: #2E7D32;
+    margin-bottom: 5px;
+}
+
+.hierarchy-step h3 {
+    font-size: 1.1rem;
+    color: #1a237e;
+    margin-bottom: 5px;
+}
+
+.hierarchy-step p {
+    font-size: 0.85rem;
+    color: #666;
+    margin: 0;
+}
+
+.hierarchy-arrow {
+    color: #1a237e;
+    font-size: 1.2rem;
+}
+
+/* Mobile: Stack vertically and rotate arrows */
+@media (max-width: 768px) {
+    .hierarchy-flow {
+        flex-direction: column;
+    }
+    .hierarchy-arrow {
+        transform: rotate(90deg);
+        margin: 5px 0;
+    }
+}
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .social-icons a {
+            color: #1a237e;
+            font-size: 1.2rem;
+            transition: color 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #2E7D32;
+        }
+
+        .tiktok-link {
+            text-align: center;
+            font-size: 0.85rem;
+            margin-bottom: 20px;
+            color: #666;
+        }
+
+        .tiktok-link a {
+            color: #1a237e;
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .nav-menu li {
+            margin-bottom: 5px;
+        }
+
+        .nav-menu a {
+            display: block;
+            padding: 10px 15px;
+            color: #1a237e;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            background: #f5f5f5;
+            color: #2E7D32;
+        }
+
+        .nav-menu a.active {
+            color: #e91e63;
+        }
+
+        .donate-btn-sidebar {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: #2E7D32;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: background 0.3s;
+        }
+
+        .donate-btn-sidebar:hover {
+            background: #1B5E20;
+        }
+
+        /* MAIN CONTENT */
+        .main-content {
+            margin-left: 250px;
+            flex: 1;
+            padding: 20px;
+        }
+
+        /* TOP SECTION: Prayer Times + Calendar */
+        /* TOP SECTION LAYOUT */
+.top-section {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 900px) {
+    .top-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* PRAYER TIMES CONTAINER */
+.prayer-times-container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* GREEN PRAYER BOXES */
+.prayer-times-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.prayer-box {
+    padding: 20px 10px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.prayer-box.fajr { background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 100%); }
+.prayer-box.dhuhr { background: linear-gradient(135deg, #2E7D32 0%, #43A047 100%); }
+.prayer-box.asr { background: linear-gradient(135deg, #388E3C 0%, #66BB6A 100%); }
+.prayer-box.maghrib { background: linear-gradient(135deg, #1B5E20 0%, #43A047 100%); }
+.prayer-box.isha { background: linear-gradient(135deg, #0d3316 0%, #1B5E20 100%); }
+
+.prayer-box h3 {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.prayer-box .icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.prayer-box .time-label {
+    font-size: 0.7rem;
+    opacity: 0.85;
+    margin: 8px 0 3px;
+    text-transform: uppercase;
+}
+
+.prayer-box .time {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.islamic-date {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #f5f5f5;
+    border-radius: 5px;
+}
+
+.jumuah-times {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.sunrise-time {
+    float: right;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.full-timetable-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background: #e3f2fd;
+    color: #1a237e;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: background 0.3s;
+}
+
+.full-timetable-btn:hover {
+    background: #bbdefb;
+}
+
+/* CALENDAR CONTAINER */
+.calendar-container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.events-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-height: 200px;
+}
+
+.event-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.event-item:hover {
+    transform: translateX(5px);
+    background: #f0f0f0;
+}
+
+.event-date {
+    background: #1a237e;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    min-width: 60px;
+}
+
+.event-date .day {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.event-date .month {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    margin-top: 3px;
+}
+
+.event-details {
+    flex: 1;
+}
+
+.event-details h4 {
+    color: #1a237e;
+    font-size: 1rem;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.event-details p {
+    color: #666;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.event-detail-btn {
+    padding: 8px 15px;
+    background: #f5f5f5;
+    color: #1a237e;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.event-detail-btn:hover {
+    background: #e0e0e0;
+}
+
+.full-calendar-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background: #1a237e;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: background 0.3s;
+}
+
+.full-calendar-btn:hover {
+    background: #0d1452;
+}
+
+.no-events-message {
+    text-align: center;
+    padding: 40px 20px;
+    color: #666;
+}
+
+.no-events-message i {
+    font-size: 3rem;
+    color: #2E7D32;
+    margin-bottom: 15px;
+    opacity: 0.6;
+}
+
+.no-events-message p {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.no-events-message small {
+    font-size: 0.85rem;
+    color: #999;
+}
+
+        /* Banner/Slideshow */
+        .banner-section {
+            position: relative;
+            height: 400px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .banner-image {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .banner-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(26, 35, 126, 0.9), transparent);
+            padding: 40px;
+            color: white;
+        }
+
+        .banner-overlay h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .banner-overlay p {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .banner-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255,255,255,0.3);
+            color: white;
+            padding: 15px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.5rem;
+            transition: background 0.3s;
+        }
+
+        .banner-nav:hover {
+            background: rgba(255,255,255,0.5);
+        }
+
+        .banner-nav.prev { left: 20px; }
+        .banner-nav.next { right: 20px; }
+
+        /* Donation Section */
+        .donation-section {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .donation-content h2 {
+            color: #1a237e;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .donation-content h2 span {
+            color: #e91e63;
+        }
+
+        .quran-quote {
+            font-style: italic;
+            color: #666;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .donation-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .donation-btn {
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .donation-btn.primary {
+            background: #1a237e;
+            color: white;
+        }
+
+        .donation-btn.primary:hover {
+            background: #0d1452;
+        }
+
+        .donation-btn.secondary {
+            background: #e3f2fd;
+            color: #1a237e;
+        }
+
+        .donation-btn.secondary:hover {
+            background: #bbdefb;
+        }
+
+        .donation-video {
+            text-align: center;
+        }
+
+        .video-placeholder {
+            width: 200px;
+            height: 200px;
+            background: #f5f5f5;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .video-placeholder:hover {
+            transform: scale(1.05);
+        }
+
+        .video-placeholder i {
+            font-size: 4rem;
+            color: #03a9f4;
+        }
+
+        /* Services Icons */
+        .services-section {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(8, 1fr);
+            gap: 20px;
+        }
+
+        .service-item {
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .service-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 10px;
+            background: #f5f5f5;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: #1a237e;
+        }
+
+        .service-item p {
+            font-size: 0.85rem;
+            color: #666;
+            font-weight: 600;
+        }
+
+        /* Prayer Times Section (Detailed) */
+        .prayer-section {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .prayer-section h2 {
+            color: #1a237e;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .date-display {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 20px;
+            padding: 10px;
+            background: #f5f5f5;
+            border-radius: 5px;
+        }
+
+        .prayer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .prayer-card {
+            background: linear-gradient(135deg, #1a237e, #2E7D32);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .prayer-card.jummah {
+            background: linear-gradient(135deg, #e91e63, #c2185b);
+            grid-column: span 2;
+        }
+
+        .prayer-card h3 {
+            font-size: 1rem;
+            margin-bottom: 10px;
+        }
+
+        .prayer-card p {
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .pdf-download {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .btn-outline {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #e3f2fd;
+            color: #1a237e;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: 2px solid #1a237e;
+        }
+
+        .btn-outline:hover {
+            background: #1a237e;
+            color: white;
+        }
+
+        /* Events Section */
+        .events-section {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .events-section h2 {
+            color: #1a237e;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .event-list-manual {
+            margin-bottom: 30px;
+        }
+
+        .event-item-manual {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            background: #f5f5f5;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            transition: transform 0.3s;
+        }
+
+        .event-item-manual:hover {
+            transform: translateX(5px);
+        }
+
+        .event-icon {
+            width: 60px;
+            height: 60px;
+            background: #1a237e;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .event-info h4 {
+            color: #1a237e;
+            margin-bottom: 5px;
+        }
+
+        .event-info p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .google-calendar-embed {
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        /* Services Grid Section */
+        .services-grid-section {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .services-grid-section h2 {
+            color: #1a237e;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .services-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: #f5f5f5;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-color: #2E7D32;
+        }
+
+        .service-card i {
+            font-size: 3rem;
+            color: #2E7D32;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            color: #1a237e;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .btn-small {
+            padding: 8px 20px;
+            background: #1a237e;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .btn-small:hover {
+            background: #2E7D32;
+        }
+
+        /* Youth Section */
+        .youth-section {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .youth-section h2 {
+            color: #1a237e;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .youth-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .youth-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .youth-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .youth-card ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .youth-card ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .youth-card ul li:before {
+            content: "✓ ";
+            margin-right: 10px;
+        }
+
+        .instagram-link {
+            display: inline-block;
+            padding: 10px 20px;
+            background: white;
+            color: #1a237e;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+
+        .instagram-link:hover {
+            transform: scale(1.05);
+        }
+
+        /* News Section */
+        .news-section {
+            margin-bottom: 30px;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .news-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .news-image {
+            height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .news-content {
+            padding: 20px;
+        }
+
+        .news-content h3 {
+            color: #1a237e;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .news-content .date {
+            color: #666;
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+        }
+
+        .news-content p {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .all-articles-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: #1a237e;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+
+        .all-articles-btn:hover {
+            background: #0d1452;
+        }
+
+        /* Newsletter */
+        .newsletter-section {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .newsletter-section h2 {
+            color: #1a237e;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .newsletter-section h2 span {
+            color: #e91e63;
+        }
+
+        .newsletter-section p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .newsletter-form {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 10px;
+        }
+
+        .newsletter-form input {
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .newsletter-form button {
+            padding: 15px 30px;
+            background: #2E7D32;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .newsletter-form button:hover {
+            background: #1B5E20;
+        }
+
+        /* Footer */
+        /* FOOTER LAYOUT */
+.footer {
+    background: #1a237e; /* Dark blue */
+    color: white;
+    padding: 50px 20px 20px;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 EQUAL COLUMNS */
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Responsive: 2 columns on tablets */
+@media (max-width: 1024px) {
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+/* Responsive: 1 column on mobile */
+@media (max-width: 600px) {
+    .footer-content {
+        grid-template-columns: 1fr; 
+    }
+}
+
+/* FOOTER SECTIONS */
+.footer-section h3 {
+    color: #ffffff;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #2E7D32; /* NASFAT green underline */
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.footer-section p, .footer-section a {
+    color: #cfd8dc;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 8px;
+    text-decoration: none;
+    display: block;
+}
+
+.footer-section a:hover {
+    color: #4CAF50;
+}
+
+/* MAP WIDGET STYLING */
+.map-widget {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    margin-bottom: 15px;
+    border: 2px solid #2E7D32;
+}
+
+.map-widget iframe {
+    display: block;
+    width: 100%;
+    height: 160px; /* Keeps the map compact */
+}
+
+/* SOCIAL ICONS */
+.footer-social {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.footer-social a {
+    width: 35px;
+    height: 35px;
+    background: #2E7D32;
+    color: white !important;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+    margin-bottom: 0;
+}
+
+.footer-social a:hover {
+    background: #4CAF50;
+}
+
+/* BOTTOM COPYRIGHT BAR */
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    color: #90a4ae;
+    font-size: 0.85rem;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .services-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            .youth-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 100%;
+                position: relative;
+            }
+            .main-content {
+                margin-left: 0;
+            }
+            body {
+                flex-direction: column;
+            }
+            .top-section {
+                grid-template-columns: 1fr;
+            }
+            .prayer-times-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .donation-section {
+                grid-template-columns: 1fr;
+            }
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer {
+                grid-template-columns: 1fr;
+            }
+            .prayer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .prayer-card.jummah {
+                grid-column: span 2;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+       
+    <div class="logo">
+    <div class="logo-container">
+        <div class="logo-main-text">
+            NASFAT
+            <!-- Pure CSS Crescent -->
+            <div class="islamic-symbol"></div>
+            <!-- Pure Green Star -->
+            <span class="islamic-star">★</span>
+        </div>
+        <div class="logo-subtext">NASRUL-LAHI-L-FATIH SOCIETY</div>
+        <div class="logo-tagline">"THERE IS NO HELP EXCEPT FROM ALLAH"</div>
+        <div class="logo-mission">Building a Better Society</div>
+    </div>
+</div>
+              <div class="social-icons">
+            <a href="https://facebook.com/nasfatuk" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com/nasfatuk" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com/nasfatuk" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://youtube.com/nasfatuk" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="https://t.me/nasfatuk" target="_blank"><i class="fab fa-telegram"></i></a>
+            <a href="https://wa.me/442073945237" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+
+        <div class="tiktok-link">
+            We're on TikTok<br>
+            <a href="https://tiktok.com/@nasfatuk" target="_blank">@nasfatuk</a>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#structure">Structure (Branch/Zone/Global)</a></li>
+            <li><a href="#youth">Youth Activities</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#prayer-times">Prayer Times</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+
+        <a href="#donate" class="donate-btn-sidebar">DONATE</a>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <!-- Top Section: Prayer Times + Calendar -->
+        <!-- Top Section: Prayer Times + Calendar -->
+<!-- Top Section: Prayer Times + Calendar -->
+<div class="top-section">
+    
+    <!-- LEFT: Prayer Times -->
+    <div class="prayer-times-container">
+        <div class="prayer-times-grid">
+            <div class="prayer-box fajr">
+                <h3>FAJR</h3>
+                <div class="icon"><i class="fas fa-sun"></i></div>
+                <div class="time-label">BEGINS</div>
+                <div class="time" id="fajr-time">Loading...</div>
+                <div class="time-label">JAMA'AH</div>
+                <div class="time">04:00</div>
+            </div>
+            <div class="prayer-box dhuhr">
+                <h3>DHUHR</h3>
+                <div class="icon"><i class="fas fa-sun"></i></div>
+                <div class="time-label">BEGINS</div>
+                <div class="time" id="dhuhr-time">Loading...</div>
+                <div class="time-label">JAMA'AH</div>
+                <div class="time">13:30</div>
+            </div>
+            <div class="prayer-box asr">
+                <h3>'ASR</h3>
+                <div class="icon"><i class="fas fa-cloud-sun"></i></div>
+                <div class="time-label">BEGINS</div>
+                <div class="time" id="asr-time">Loading...</div>
+                <div class="time-label">JAMA'AH</div>
+                <div class="time">17:45</div>
+            </div>
+            <div class="prayer-box maghrib">
+                <h3>MAGHRIB</h3>
+                <div class="icon"><i class="fas fa-sun"></i></div>
+                <div class="time-label">BEGINS</div>
+                <div class="time" id="maghrib-time">Loading...</div>
+                <div class="time-label">JAMA'AH</div>
+                <div class="time">21:30</div>
+            </div>
+            <div class="prayer-box isha">
+                <h3>'ISHA</h3>
+                <div class="icon"><i class="fas fa-moon"></i></div>
+                <div class="time-label">BEGINS</div>
+                <div class="time" id="isha-time">Loading...</div>
+                <div class="time-label">JAMA'AH</div>
+                <div class="time">22:50</div>
+            </div>
+        </div>
+
+        <div class="islamic-date" id="islamic-date">
+            Loading Islamic Date...
+        </div>
+        
+        <div class="jumuah-times">
+            Jumuah Times: 1:15pm (1st) | 2:05pm (2nd)
+            <span class="sunrise-time"><i class="fas fa-sun"></i> Sunrise: <span id="sunrise-time">--:--</span></span>
+        </div>
+
+        <a href="#" class="full-timetable-btn" onclick="alert('Link to your monthly PDF timetable'); return false;">
+            <i class="fas fa-file-pdf"></i> Download Monthly Timetable (PDF)
+        </a>
+    </div>
+    <!-- END Prayer Times -->
+
+    <!-- RIGHT: Calendar (Shows Next 3 Events) -->
+    <div class="calendar-container">
+        <div class="events-list" id="google-events-list">
+            <p style="text-align: center; padding: 20px; color: #666;">
+                <i class="fas fa-spinner fa-spin"></i> Loading events...
+            </p>
+        </div>
+        
+        <a href="https://calendar.google.com/calendar?cid=abditobun%40gmail.com" target="_blank" class="full-calendar-btn">
+            Full Calendar <i class="fas fa-angle-double-right"></i>
+        </a>
+    </div>
+    <!-- END Calendar -->
+
+</div>
+<!-- END Top Section -->
+        <!-- Banner/Slideshow -->
+        <div id="home" class="banner-section">
+            <div class="banner-image">
+                <div class="banner-overlay">
+                    <h2>NASFAT Press Release: Community Unity Initiative</h2>
+                    <p>In December 2025, NASFAT UK launched a new community initiative to bring together Muslims from all backgrounds. Our thoughts and condolences continue to be with all affected families... Click on Read for the full Press Release.</p>
+                </div>
+            </div>
+            <div class="banner-nav prev"><i class="fas fa-chevron-left"></i></div>
+            <div class="banner-nav next"><i class="fas fa-chevron-right"></i></div>
+        </div>
+
+        <!-- Donation Section -->
+        <div class="donation-section" id="donate">
+            <div class="donation-content">
+                <h2>SUPPORT OUR <span>NEW BUILDING DEVELOPMENT</span></h2>
+                <p class="quran-quote">"Whoever builds a Masjid for (the sake of) Allah, then Allah will build a house for him in Paradise like it." [Muslim]</p>
+                <div class="donation-buttons">
+                    <a href="https://www.justgiving.com/crowdfunding/nasfat-uk" target="_blank" class="donation-btn primary">Let's Build Together - Donate now <i class="fas fa-angle-double-right"></i></a>
+                    <a href="https://www.justgiving.com/nasfat-uk" target="_blank" class="donation-btn secondary">Donate via JustGiving <i class="fas fa-angle-double-right"></i></a>
+                </div>
+            </div>
+            <div class="donation-video">
+                <div class="video-placeholder" onclick="alert('Embed YouTube video here')">
+                    <i class="fas fa-play-circle"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services Icons -->
+        <div class="services-section">
+            <div class="services-grid">
+                <div class="service-item" onclick="alert('Funeral Fund information')">
+                    <div class="service-icon"><i class="fas fa-mosque"></i></div>
+                    <p>Funeral Fund</p>
+                </div>
+                <div class="service-item" onclick="alert('NASFAT Islamic Institute information')">
+                    <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <p>NASFAT Islamic Institute</p>
+                </div>
+                <div class="service-item" onclick="alert('Youth Scouts information')">
+                    <div class="service-icon"><i class="fas fa-compass"></i></div>
+                    <p>Youth Scouts</p>
+                </div>
+                <div class="service-item" onclick="alert('Finance & Fundraising information')">
+                    <div class="service-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <p>Finance & Fundraising</p>
+                </div>
+                <div class="service-item" onclick="alert('NASFAT Policies information')">
+                    <div class="service-icon"><i class="fas fa-file-alt"></i></div>
+                    <p>NASFAT Policies</p>
+                </div>
+                <div class="service-item" onclick="alert('NASFAT FC information')">
+                    <div class="service-icon"><i class="fas fa-futbol"></i></div>
+                    <p>NASFAT FC</p>
+                </div>
+                <div class="service-item" onclick="alert('NASFAT Youth Club information')">
+                    <div class="service-icon"><i class="fas fa-users"></i></div>
+                    <p>NASFAT Youth Club</p>
+                </div>
+                <div class="service-item" onclick="alert('Sisters Deen & Dine information')">
+                    <div class="service-icon"><i class="fas fa-utensils"></i></div>
+                    <p>Sisters Deen & Dine</p>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- Events Section -->
+        <div id="events" class="events-section">
+            <h2><i class="fas fa-calendar-alt"></i> Events Happening</h2>
+            
+            <div class="event-list-manual">
+                <div class="event-item-manual">
+                    <div class="event-icon"><i class="fas fa-pray"></i></div>
+                    <div class="event-info">
+                        <h4>Sunday Asalatu Session</h4>
+                        <p>Every Sunday | 11:00 AM - 2:00 PM | Main Hall</p>
+                    </div>
+                </div>
+                <div class="event-item-manual">
+                    <div class="event-icon"><i class="fas fa-book-reader"></i></div>
+                    <div class="event-info">
+                        <h4>Madrasah Classes</h4>
+                        <p>Every Sunday | 12:00 PM - 3:00 PM | Education Wing</p>
+                    </div>
+                </div>
+                <div class="event-item-manual">
+                    <div class="event-icon"><i class="fas fa-quran"></i></div>
+                    <div class="event-info">
+                        <h4>Quran Recitation Circle</h4>
+                        <p>Monthly | Last Saturday | 2:00 PM - 4:00 PM</p>
+                    </div>
+                </div>
+                <div class="event-item-manual">
+                    <div class="event-icon"><i class="fas fa-female"></i></div>
+                    <div class="event-info">
+                        <h4>Women's Islamic Circle</h4>
+                        <p>Monthly | Second Sunday | 11:00 AM - 1:00 PM</p>
+                    </div>
+                </div>
+                <div class="event-item-manual">
+                    <div class="event-icon"><i class="fas fa-child"></i></div>
+                    <div class="event-info">
+                        <h4>Youth Monthly Sessions</h4>
+                        <p>Monthly | Third Saturday | 3:00 PM - 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+
+                <i class="fas fa-info-circle"></i> To add events, create a Google Calendar and replace YOUR_CALENDAR_ID above
+            </p>
+        </div>
+
+        <!-- Services Grid Section -->
+        <div id="services" class="services-grid-section">
+            <h2><i class="fas fa-concierge-bell"></i> Our Services</h2>
+            <div class="services-cards-grid">
+                <div class="service-card">
+                    <i class="fas fa-building"></i>
+                    <h3>Hall for Hire</h3>
+                    <p>Our facilities are available for weddings, lectures, conferences, and community gatherings. Competitive rates for members.</p>
+                    <!-- Facility Hire Button -->
+<a href="facility-hire.html" class="btn-small">Enquire Now</a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-school"></i>
+                    <h3>Madrasah</h3>
+                    <p>Islamic education for children and adults. Weekend and weekday classes available. Quran memorization and Arabic language programs.</p>
+                    <a href="madrasah.html" class="btn-small">Sign Up</a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-ring"></i>
+                    <h3>Nikkah Services</h3>
+                    <p>Islamic marriage ceremony conducted by qualified Imams. Nikkah certificates issued. Pre-marital counseling available.</p>
+                    <a href="nikkah.html" class="btn-small">Enquire Now</a>
+                </div>
+                <div class="service-card">
+    <i class="fas fa-book"></i>
+    <h3>Prayer Book</h3>
+    <p>Here is where you can download the NASFAT prayer book. This complete digital guide with translations and transliterations is completely free for everyone.</p>
+    
+    <!-- Replace the href below with your actual Google Drive PDF link -->
+    <a href="https://drive.google.com/file/d/1KVMLbJ-hLDANgN-b7xG3sUSp-ibOegOF/view?usp=sharing" target="_blank" class="btn-small">
+       Download Prayer Book
+    </a>
+</div>
+            </div>
+        </div>
+
+        <!-- Youth Section -->
+        <div id="youth" class="youth-section">
+            <h2><i class="fas fa-running"></i> Youth Activities</h2>
+            <div class="youth-content">
+                <div class="youth-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> Branch Activities</h3>
+                    <ul>
+                        <li>Weekly youth circles</li>
+                        <li>Sports tournaments</li>
+                        <li>Community service projects</li>
+                        <li>Islamic quiz competitions</li>
+                        <li>Mentorship programs</li>
+                    </ul>
+                    <a href="https://instagram.com/nasfatuk_youth" target="_blank" class="instagram-link">
+                        <i class="fab fa-instagram"></i> Follow on Instagram
+                    </a>
+                </div>
+                <div class="youth-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <h3><i class="fas fa-globe"></i> Zonal Activities</h3>
+                    <ul>
+                        <li>Annual youth conference</li>
+                        <li>Inter-branch competitions</li>
+                        <li>Leadership training camps</li>
+                        <li>National youth retreats</li>
+                        <li>Networking events</li>
+                    </ul>
+                    <a href="https://instagram.com/nasfatuk_zonal" target="_blank" class="instagram-link">
+                        <i class="fab fa-instagram"></i> Follow Zonal Page
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Structure Section -->
+        <section id="structure" class="structure-section">
+    <h2><i class="fas fa-sitemap"></i> Our Structure</h2>
+    
+    <div class="hierarchy-flow">
+        <!-- Level 1: HQ -->
+        <div class="hierarchy-step">
+            <div class="step-icon"><i class="fas fa-globe"></i></div>
+            <h3>Global HQ</h3>
+            <p>NASFAT International Headquarters</p>
+        </div>
+        
+        <!-- Arrow -->
+        <div class="hierarchy-arrow"><i class="fas fa-arrow-right"></i></div>
+        
+        <!-- Level 2: ZEC -->
+        <div class="hierarchy-step">
+            <div class="step-icon"><i class="fas fa-layer-group"></i></div>
+            <h3>ZEC</h3>
+            <p>Zone Executive Council (UK Zone)</p>
+        </div>
+        
+        <!-- Arrow -->
+        <div class="hierarchy-arrow"><i class="fas fa-arrow-right"></i></div>
+        
+        <!-- Level 3: Branches (Highlighted) -->
+        <div class="hierarchy-step active">
+            <div class="step-icon"><i class="fas fa-mosque"></i></div>
+            <h3>Branches</h3>
+            <p>Dartford Pageswalk & Local Branches</p>
+        </div>
+    </div>
+</section>
+
+        <!-- About Section -->
+        <div id="about" class="prayer-section">
+            <h2><i class="fas fa-info-circle"></i> About Us</h2>
+            <div style="line-height: 1.8; color: #666; font-size: 1.1rem;">
+                <p style="margin-bottom: 15px;"><strong>Bismillahir-Rahmanir-Raheem</strong></p>
+                <p style="margin-bottom: 15px;">The quest for Islamic knowledge and brotherly associating led to the forum where Muslim faithfuls meet with learned Islamic scholars to know more about the religion favoured by <strong>Almighty Allah - AL-ISLAAM.</strong></p>
+                <p style="margin-bottom: 15px;">In response to the call of Allah (SWT) in Q3:104, letters of invitation were dispatched to some select Muslim elites from all walks of life. Consequently, on <strong>Sunday March 5th, 1995</strong> the Society, <strong>NASRUL-LAHI-IL-FATHI (NASFAT)</strong> had its inaugural prayer session.</p>
+                <p style="margin-bottom: 15px;">The Society through the unflinching support of Almighty Allah (SWT) and dint of hard work on the part of the Executive Council, the Council of Elders, the Mission Board, coupled with the unrelenting cooperation of devoted members, has been growing from strength to strength.</p>
+            </div>
+        </div>
+
+        <!-- News Section -->
+        <div class="news-section">
+            <h2 style="text-align: center; color: #1a237e; margin-bottom: 30px;">Latest News & Updates</h2>
+            <div class="news-grid">
+                        </div>
+
+        <!-- Newsletter -->
+        <div class="newsletter-section">
+            <h2>Subscribe to our <span>newsletter</span></h2>
+            <p>Sign up for the latest NASFAT UK & Ireland news. Receive important announcements, regular updates and exclusive content delivered straight to your inbox.</p>
+            <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing! (Integrate with Mailchimp or Formspree)');">
+                <input type="email" placeholder="Your email address *" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+        <!-- Footer -->
+      <footer id="contact" class="footer">
+    <div class="footer-content">
+        
+        <!-- COLUMN 1: LOGO & INFO -->
+        <div class="footer-section">
+            <div style="font-size: 2.5rem; color: #2E7D32; margin-bottom: 15px;">
+                <i class="fas fa-mosque"></i>
+            </div>
+            <p style="font-weight: bold; color: white;">NASFAT Dartford</p>
+            <p>Pageswalk Branch</p>
+        </div>
+
+        <!-- COLUMN 2: ADDRESS -->
+        <div class="footer-section">
+            <h3>Where to Find Us</h3>
+            <p><strong>NASFAT Islamic Community Centre</strong></p>
+            <p>St. Ronans View<br>Dartford, DA1 1AE<br>United Kingdom</p>
+            
+            <p style="margin-top: 15px;"><strong>Prayer Times:</strong></p>
+            <p>Jumu'ah: 1:00pm (Khutbah)<br>Prayer: 1:30pm</p>
+        </div>
+
+        <!-- COLUMN 3: MAP WIDGET -->
+        <div class="footer-section">
+            <h3>Satellite View</h3>
+            <div class="map-widget">
+                <!-- This is a working embed for St Ronans View, Dartford -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.5!2d0.215!3d51.446!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47d8a1234567890%3A0xabcdef1234567890!2sSt%20Ronans%20View%2C%20Dartford%20DA1%201AE!5e1!3m2!1sen!2suk!4v1234567890123!5m2!1sen!2suk" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=St+Ronans+View+Dartford+DA1+1AE" target="_blank" style="color: #4CAF50; font-weight: bold; font-size: 0.9rem;">
+                <i class="fas fa-directions"></i> Get Directions
+            </a>
+        </div>
+
+        <!-- COLUMN 4: CONTACT & SOCIALS -->
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-phone" style="color:#2E7D32; width:20px;"></i> <a href="tel:+44 7886474973">+44 7886474973</a></p>
+            <p><i class="fas fa-envelope" style="color:#2E7D32; width:20px;"></i> <a href="mailto:info@nasfat.org.uk">info@nasfat.org.uk</a></p>
+            
+            <p style="margin-top: 15px;"><strong>Admin Hours:</strong></p>
+            <p>Mon-Thu: 10am - 7pm<br>Fri: 3pm - 7pm</p>
+            
+            <div class="footer-social">
+                <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BOTTOM COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>&copy; 2026 NASFAT Dartford Pageswalk Branch. All rights reserved.</p>
+    </div>
+</footer>
+    </main>
+
+    <script>
+        // ===== PRAYER TIMES API INTEGRATION =====
+// ===== PRAYER TIMES API FOR DARTFORD =====
+async function getPrayerTimes() {
+    try {
+        const date = new Date();
+        const dateStr = `${date.getDate()}-${date.getMonth()+1}-${date.getFullYear()}`;
+        
+        // Using Aladhan API for DARTFORD, UK (Method 2 = ISNA/Europe standard)
+        const response = await fetch(`https://api.aladhan.com/v1/timingsByCity/${dateStr}?city=Dartford&country=United Kingdom&method=2`);
+        const data = await response.json();
+        
+        if(data.code === 200) {
+            const timings = data.data.timings;
+            const hijri = data.data.date.hijri;
+            const gregorian = data.data.date.readable;
+            
+            // Update top section times
+            const fajrTime = document.getElementById('fajr-time');
+            const dhuhrTime = document.getElementById('dhuhr-time');
+            const asrTime = document.getElementById('asr-time');
+            const maghribTime = document.getElementById('maghrib-time');
+            const ishaTime = document.getElementById('isha-time');
+            const sunriseTime = document.getElementById('sunrise-time');
+            const islamicDate = document.getElementById('islamic-date');
+            
+            if(fajrTime) fajrTime.innerText = timings.Fajr;
+            if(dhuhrTime) dhuhrTime.innerText = timings.Dhuhr;
+            if(asrTime) asrTime.innerText = timings.Asr;
+            if(maghribTime) maghribTime.innerText = timings.Maghrib;
+            if(ishaTime) ishaTime.innerText = timings.Isha;
+            if(sunriseTime) sunriseTime.innerText = timings.Sunrise;
+            
+            // Update Islamic Date
+            if(islamicDate) {
+                islamicDate.innerText = `${hijri.day} ${hijri.month.en} ${hijri.year} AH`;
+            }
+            
+            // Update full date display if it exists
+            const fullDateDisplay = document.getElementById('full-date-display');
+            if(fullDateDisplay) {
+                fullDateDisplay.innerText = `${hijri.day} ${hijri.month.en} ${hijri.year} AH | ${gregorian}`;
+            }
+            
+            console.log('Prayer times loaded successfully for Dartford');
+        } else {
+            console.error('API Error:', data.status);
+            showPrayerTimeError();
+        }
+    } catch (error) {
+        console.error('Error fetching prayer times:', error);
+        showPrayerTimeError();
+    }
+}
+
+// Error handler
+function showPrayerTimeError() {
+    const islamicDate = document.getElementById('islamic-date');
+    if(islamicDate) {
+        islamicDate.innerText = 'Prayer times for Dartford';
+    }
+    console.log('Using fallback prayer times');
+}
+        // ===== BANNER SLIDESHOW =====
+        const banners = [
+            {
+                title: "NASFAT Press Release: Community Unity Initiative",
+                text: "In December 2025, NASFAT UK launched a new community initiative to bring together Muslims from all backgrounds. Our thoughts and condolences continue to be with all affected families..."
+            },
+            {
+                title: "Annual Charity Drive 2026",
+                text: "Join us in our mission to support families in need across the UK. Every donation makes a difference. Together we raised over £50,000 last year!"
+            },
+            {
+                title: "New Islamic Education Programs",
+                text: "Enroll your children in our comprehensive Islamic education programs starting this September. Weekend and weekday classes available."
+            },
+            {
+                title: "Youth Leadership Camp",
+                text: "Registration now open for our annual youth leadership development camp. Build skills, make friends, and strengthen your faith."
+            }
+        ];
+
+        let currentBanner = 0;
+        const bannerOverlay = document.querySelector('.banner-overlay');
+
+        function updateBanner() {
+            bannerOverlay.innerHTML = `
+                <h2>${banners[currentBanner].title}</h2>
+                <p>${banners[currentBanner].text}</p>
+            `;
+        }
+
+        document.querySelector('.banner-nav.next').addEventListener('click', (e) => {
+            e.stopPropagation();
+            currentBanner = (currentBanner + 1) % banners.length;
+            updateBanner();
+        });
+
+        document.querySelector('.banner-nav.prev').addEventListener('click', (e) => {
+            e.stopPropagation();
+            currentBanner = (currentBanner - 1 + banners.length) % banners.length;
+            updateBanner();
+        });
+
+        // Auto-advance banner every 5 seconds
+        setInterval(() => {
+            currentBanner = (currentBanner + 1) % banners.length;
+            updateBanner();
+        }, 5000);
+
+        // ===== SMOOTH SCROLLING FOR NAVIGATION =====
+        document.querySelectorAll('.nav-menu a, .footer-section a, .full-calendar-btn').forEach(link => {
+            link.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href.startsWith('#')) {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        // Update active state
+                        document.querySelectorAll('.nav-menu a').forEach(a => a.classList.remove('active'));
+                        this.classList.add('active');
+                    }
+                }
+            });
+        });
+
+        // ===== DONATE BUTTON SCROLL =====
+        document.querySelectorAll('.donate-btn-sidebar, .donation-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                if (this.getAttribute('href') === '#donate') {
+                    e.preventDefault();
+                    const target = document.getElementById('donate');
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // ===== EVENT DETAIL BUTTONS =====
+        document.querySelectorAll('.event-detail-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const eventName = this.closest('.event-item').querySelector('h4').textContent;
+                const eventDate = this.closest('.event-item').querySelector('.event-date').textContent;
+                alert(`Event: ${eventName}\nDate: ${eventDate}\n\nFor more details, check the full calendar or contact us at info@nasfat.org.uk`);
+            });
+        });
+
+        // ===== NEWSLETTER FORM =====
+        document.querySelector('.newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[type="email"]').value;
+            
+            // Integration options:
+            // 1. Formspree: Change form action to "https://formspree.io/f/YOUR_ID"
+            // 2. Mailchimp: Use their embed code instead
+            // 3. EmailJS: For client-side email sending
+            
+            alert(`Thank you for subscribing with: ${email}\n\nTo make this work for real:\n1. Sign up at Formspree.io\n2. Replace form action with your endpoint\n3. Or integrate Mailchimp`);
+            
+            this.reset();
+        });
+
+        // ===== ACTIVE NAVIGATION ON SCROLL =====
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('section, .prayer-section, .events-section, .services-grid-section, .youth-section');
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            document.querySelectorAll('.nav-menu a').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // ===== INITIALIZE =====
+        // Load prayer times on page load
+        getPrayerTimes();
+        
+        // Update prayer times at midnight
+        const now = new Date();
+        const tomorrow = new Date(now);
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        tomorrow.setHours(0, 0, 0, 0);
+        const msUntilMidnight = tomorrow - now;
+        
+        setTimeout(() => {
+            getPrayerTimes();
+            // Then update every 24 hours
+            setInterval(getPrayerTimes, 24 * 60 * 60 * 1000);
+        }, msUntilMidnight);
+
+        // ===== GOOGLE CALENDAR INTEGRATION =====
+// ===== GOOGLE CALENDAR API - SHOW NEXT 3 EVENTS =====
+const CALENDAR_ID = 'abditobun@gmail.com';
+const API_KEY = 'AIzaSyA608KrES56QE2HGhZHEsOTm44fkBl9LjM';
+
+async function loadGoogleCalendarEvents() {
+    const container = document.getElementById('google-events-list');
+    if (!container) return;
+
+    try {
+        const now = new Date().toISOString();
+        const url = `https://www.googleapis.com/calendar/v3/calendars/${CALENDAR_ID}/events?key=${API_KEY}&orderBy=startTime&singleEvents=true&maxResults=3&timeMin=${now}`;
+        
+        const response = await fetch(url);
+        
+        if (!response.ok) {
+            throw new Error('Failed to fetch events');
+        }
+        
+        const data = await response.json();
+        const events = data.items;
+
+        if (!events || events.length === 0) {
+            // Show "No Events" Message
+            container.innerHTML = `
+                <div class="no-events-message">
+                    <i class="fas fa-calendar-check"></i>
+                    <p>No Upcoming Events</p>
+                    <small>Check back later for new events</small>
+                </div>
+            `;
+            return;
+        }
+
+        // Clear loading message
+        container.innerHTML = '';
+
+        // Display next 3 events
+        events.forEach(event => {
+            const startDate = new Date(event.start.dateTime || event.start.date);
+            const day = startDate.getDate();
+            const month = startDate.toLocaleString('en', { month: 'short' }).toUpperCase();
+            const weekday = startDate.toLocaleDateString('en', { weekday: 'long' });
+            const timeStr = event.start.dateTime 
+                ? startDate.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }) 
+                : 'All Day';
+            
+            const eventHTML = `
+                <div class="event-item">
+                    <div class="event-date">
+                        <div class="day">${day}</div>
+                        <div class="month">${month}</div>
+                    </div>
+                    <div class="event-details">
+                        <h4>${event.summary}</h4>
+                        <p>${weekday} ${timeStr}</p>
+                    </div>
+                </div>
+            `;
+            
+            container.innerHTML += eventHTML;
+        });
+
+        console.log(`✓ Loaded ${events.length} events from Google Calendar`);
+
+    } catch (error) {
+        console.error('Calendar Error:', error);
+        container.innerHTML = `
+            <div class="no-events-message">
+                <i class="fas fa-exclamation-circle" style="color: #e91e63;"></i>
+                <p>Unable to load events</p>
+                <small>Please check back later</small>
+            </div>
+        `;
+    }
+}
+
+// Load events when page loads
+document.addEventListener('DOMContentLoaded', loadGoogleCalendarEvents);    </script>
+</body>
+</html>
